@@ -1,0 +1,448 @@
+ano,setor,empresas
+2000,Agropecuária,2
+2000,"Beleza, consertos e outros",54
+2000,Comércio,909
+2000,Construção,103
+2000,"Cultura, esporte e lazer",21
+2000,Educação,43
+2000,"Energia, água e resíduos",4
+2000,Extração mineral,3
+2000,Finanças e seguros,30
+2000,Hotéis e alimentação,89
+2000,Imobiliário,12
+2000,Indústria,83
+2000,Saúde,138
+2000,Serviços administrativos,132
+2000,Serviços profissionais,72
+2000,Tecnologia e comunicação,53
+2000,Transporte e entregas,19
+2001,"Beleza, consertos e outros",47
+2001,Comércio,803
+2001,Construção,94
+2001,"Cultura, esporte e lazer",25
+2001,Educação,42
+2001,"Energia, água e resíduos",2
+2001,Finanças e seguros,24
+2001,Hotéis e alimentação,90
+2001,Imobiliário,11
+2001,Indústria,82
+2001,Não classificado,4
+2001,Saúde,59
+2001,Serviços administrativos,158
+2001,Serviços profissionais,62
+2001,Tecnologia e comunicação,36
+2001,Transporte e entregas,14
+2002,Agropecuária,1
+2002,"Beleza, consertos e outros",58
+2002,Comércio,933
+2002,Construção,96
+2002,"Cultura, esporte e lazer",39
+2002,Educação,56
+2002,"Energia, água e resíduos",4
+2002,Extração mineral,1
+2002,Finanças e seguros,22
+2002,Hotéis e alimentação,83
+2002,Imobiliário,11
+2002,Indústria,76
+2002,Não classificado,1
+2002,Saúde,60
+2002,Serviços administrativos,145
+2002,Serviços profissionais,69
+2002,Tecnologia e comunicação,29
+2002,Transporte e entregas,18
+2003,"Beleza, consertos e outros",42
+2003,Comércio,662
+2003,Construção,72
+2003,"Cultura, esporte e lazer",22
+2003,Educação,47
+2003,"Energia, água e resíduos",3
+2003,Extração mineral,1
+2003,Finanças e seguros,26
+2003,Hotéis e alimentação,72
+2003,Imobiliário,15
+2003,Indústria,61
+2003,Saúde,47
+2003,Serviços administrativos,107
+2003,Serviços profissionais,66
+2003,Tecnologia e comunicação,27
+2003,Transporte e entregas,23
+2004,Agropecuária,2
+2004,"Beleza, consertos e outros",52
+2004,Comércio,669
+2004,Construção,73
+2004,"Cultura, esporte e lazer",31
+2004,Educação,40
+2004,"Energia, água e resíduos",2
+2004,Extração mineral,1
+2004,Finanças e seguros,21
+2004,Hotéis e alimentação,89
+2004,Imobiliário,8
+2004,Indústria,57
+2004,Saúde,47
+2004,Serviços administrativos,103
+2004,Serviços profissionais,50
+2004,Tecnologia e comunicação,28
+2004,Transporte e entregas,21
+2005,Agropecuária,2
+2005,"Beleza, consertos e outros",50
+2005,Comércio,707
+2005,Construção,75
+2005,"Cultura, esporte e lazer",18
+2005,Educação,33
+2005,"Energia, água e resíduos",2
+2005,Finanças e seguros,27
+2005,Hotéis e alimentação,89
+2005,Imobiliário,18
+2005,Indústria,71
+2005,Não classificado,1
+2005,Saúde,29
+2005,Serviços administrativos,104
+2005,Serviços profissionais,79
+2005,Tecnologia e comunicação,35
+2005,Transporte e entregas,25
+2006,Agropecuária,1
+2006,"Beleza, consertos e outros",45
+2006,Comércio,654
+2006,Construção,73
+2006,"Cultura, esporte e lazer",27
+2006,Educação,34
+2006,"Energia, água e resíduos",2
+2006,Extração mineral,2
+2006,Finanças e seguros,19
+2006,Hotéis e alimentação,95
+2006,Imobiliário,19
+2006,Indústria,83
+2006,Saúde,23
+2006,Serviços administrativos,109
+2006,Serviços profissionais,65
+2006,Tecnologia e comunicação,35
+2006,Transporte e entregas,20
+2007,"Beleza, consertos e outros",75
+2007,Comércio,717
+2007,Construção,121
+2007,"Cultura, esporte e lazer",24
+2007,Educação,45
+2007,Finanças e seguros,26
+2007,Hotéis e alimentação,107
+2007,Imobiliário,34
+2007,Indústria,59
+2007,Não classificado,1
+2007,Saúde,30
+2007,Serviços administrativos,134
+2007,Serviços profissionais,82
+2007,Tecnologia e comunicação,55
+2007,Transporte e entregas,32
+2008,Agropecuária,1
+2008,"Beleza, consertos e outros",57
+2008,Comércio,849
+2008,Construção,151
+2008,"Cultura, esporte e lazer",13
+2008,Educação,52
+2008,"Energia, água e resíduos",4
+2008,Extração mineral,2
+2008,Finanças e seguros,29
+2008,Hotéis e alimentação,116
+2008,Imobiliário,32
+2008,Indústria,67
+2008,Saúde,55
+2008,Serviços administrativos,133
+2008,Serviços profissionais,78
+2008,Tecnologia e comunicação,52
+2008,Transporte e entregas,30
+2009,"Beleza, consertos e outros",66
+2009,Comércio,820
+2009,Construção,190
+2009,"Cultura, esporte e lazer",21
+2009,Educação,44
+2009,"Energia, água e resíduos",3
+2009,Extração mineral,1
+2009,Finanças e seguros,26
+2009,Hotéis e alimentação,122
+2009,Imobiliário,29
+2009,Indústria,81
+2009,Saúde,47
+2009,Serviços administrativos,129
+2009,Serviços profissionais,127
+2009,Tecnologia e comunicação,63
+2009,Transporte e entregas,26
+2010,Agropecuária,8
+2010,"Beleza, consertos e outros",643
+2010,Comércio,2575
+2010,Construção,431
+2010,"Cultura, esporte e lazer",59
+2010,Educação,155
+2010,"Energia, água e resíduos",14
+2010,Finanças e seguros,23
+2010,Hotéis e alimentação,466
+2010,Imobiliário,40
+2010,Indústria,583
+2010,Não classificado,3
+2010,Saúde,69
+2010,Serviços administrativos,372
+2010,Serviços profissionais,294
+2010,Tecnologia e comunicação,112
+2010,Transporte e entregas,112
+2011,Agropecuária,5
+2011,"Beleza, consertos e outros",507
+2011,Comércio,2429
+2011,Construção,520
+2011,"Cultura, esporte e lazer",58
+2011,Educação,123
+2011,"Energia, água e resíduos",5
+2011,Extração mineral,2
+2011,Finanças e seguros,18
+2011,Hotéis e alimentação,481
+2011,Imobiliário,49
+2011,Indústria,444
+2011,Não classificado,3
+2011,Saúde,71
+2011,Serviços administrativos,354
+2011,Serviços profissionais,304
+2011,Tecnologia e comunicação,126
+2011,Transporte e entregas,135
+2012,Agropecuária,8
+2012,"Beleza, consertos e outros",543
+2012,Comércio,2631
+2012,Construção,474
+2012,"Cultura, esporte e lazer",59
+2012,Educação,156
+2012,"Energia, água e resíduos",7
+2012,Extração mineral,1
+2012,Finanças e seguros,40
+2012,Hotéis e alimentação,513
+2012,Imobiliário,80
+2012,Indústria,498
+2012,Não classificado,4
+2012,Saúde,61
+2012,Serviços administrativos,373
+2012,Serviços profissionais,353
+2012,Tecnologia e comunicação,104
+2012,Transporte e entregas,159
+2013,Agropecuária,3
+2013,"Beleza, consertos e outros",638
+2013,Comércio,2828
+2013,Construção,592
+2013,"Cultura, esporte e lazer",85
+2013,Educação,205
+2013,"Energia, água e resíduos",7
+2013,Extração mineral,1
+2013,Finanças e seguros,38
+2013,Hotéis e alimentação,672
+2013,Imobiliário,75
+2013,Indústria,542
+2013,Saúde,81
+2013,Serviços administrativos,414
+2013,Serviços profissionais,387
+2013,Tecnologia e comunicação,117
+2013,Transporte e entregas,140
+2014,Agropecuária,3
+2014,"Beleza, consertos e outros",672
+2014,Comércio,3052
+2014,Construção,590
+2014,"Cultura, esporte e lazer",135
+2014,Educação,216
+2014,"Energia, água e resíduos",7
+2014,Extração mineral,1
+2014,Finanças e seguros,55
+2014,Hotéis e alimentação,699
+2014,Imobiliário,83
+2014,Indústria,606
+2014,Não classificado,3
+2014,Saúde,127
+2014,Serviços administrativos,451
+2014,Serviços profissionais,440
+2014,Tecnologia e comunicação,157
+2014,Transporte e entregas,160
+2015,Agropecuária,4
+2015,"Beleza, consertos e outros",801
+2015,Comércio,3276
+2015,Construção,630
+2015,"Cultura, esporte e lazer",131
+2015,Educação,279
+2015,"Energia, água e resíduos",14
+2015,Finanças e seguros,58
+2015,Hotéis e alimentação,790
+2015,Imobiliário,59
+2015,Indústria,740
+2015,Não classificado,52
+2015,Saúde,145
+2015,Serviços administrativos,494
+2015,Serviços profissionais,587
+2015,Tecnologia e comunicação,191
+2015,Transporte e entregas,235
+2016,Agropecuária,11
+2016,"Beleza, consertos e outros",814
+2016,Comércio,3288
+2016,Construção,705
+2016,"Cultura, esporte e lazer",181
+2016,Educação,427
+2016,"Energia, água e resíduos",22
+2016,Extração mineral,1
+2016,Finanças e seguros,52
+2016,Hotéis e alimentação,939
+2016,Imobiliário,67
+2016,Indústria,754
+2016,Não classificado,92
+2016,Saúde,222
+2016,Serviços administrativos,553
+2016,Serviços profissionais,634
+2016,Tecnologia e comunicação,207
+2016,Transporte e entregas,277
+2017,Agropecuária,14
+2017,"Beleza, consertos e outros",1081
+2017,Comércio,3423
+2017,Construção,795
+2017,"Cultura, esporte e lazer",169
+2017,Educação,387
+2017,"Energia, água e resíduos",13
+2017,Extração mineral,1
+2017,Finanças e seguros,73
+2017,Hotéis e alimentação,970
+2017,Imobiliário,74
+2017,Indústria,731
+2017,Não classificado,92
+2017,Saúde,230
+2017,Serviços administrativos,554
+2017,Serviços profissionais,792
+2017,Tecnologia e comunicação,231
+2017,Transporte e entregas,357
+2018,Agropecuária,25
+2018,"Beleza, consertos e outros",1298
+2018,Comércio,3588
+2018,Construção,996
+2018,"Cultura, esporte e lazer",143
+2018,Educação,556
+2018,"Energia, água e resíduos",16
+2018,Extração mineral,2
+2018,Finanças e seguros,83
+2018,Hotéis e alimentação,1187
+2018,Imobiliário,80
+2018,Indústria,860
+2018,Não classificado,129
+2018,Saúde,279
+2018,Serviços administrativos,728
+2018,Serviços profissionais,819
+2018,Tecnologia e comunicação,312
+2018,Transporte e entregas,546
+2019,Agropecuária,30
+2019,"Beleza, consertos e outros",1475
+2019,Comércio,3919
+2019,Construção,1173
+2019,"Cultura, esporte e lazer",145
+2019,Educação,769
+2019,"Energia, água e resíduos",30
+2019,Extração mineral,2
+2019,Finanças e seguros,125
+2019,Hotéis e alimentação,1654
+2019,Imobiliário,125
+2019,Indústria,1047
+2019,Não classificado,162
+2019,Saúde,435
+2019,Serviços administrativos,916
+2019,Serviços profissionais,1138
+2019,Tecnologia e comunicação,524
+2019,Transporte e entregas,1004
+2020,Agropecuária,43
+2020,"Beleza, consertos e outros",1379
+2020,Comércio,4544
+2020,Construção,1138
+2020,"Cultura, esporte e lazer",113
+2020,Educação,793
+2020,"Energia, água e resíduos",31
+2020,Extração mineral,2
+2020,Finanças e seguros,91
+2020,Hotéis e alimentação,2090
+2020,Imobiliário,145
+2020,Indústria,1300
+2020,Não classificado,163
+2020,Saúde,426
+2020,Serviços administrativos,928
+2020,Serviços profissionais,1372
+2020,Tecnologia e comunicação,528
+2020,Transporte e entregas,1039
+2021,Agropecuária,42
+2021,"Beleza, consertos e outros",1605
+2021,Comércio,5380
+2021,Construção,1429
+2021,"Cultura, esporte e lazer",251
+2021,Educação,1281
+2021,"Energia, água e resíduos",27
+2021,Finanças e seguros,182
+2021,Hotéis e alimentação,2203
+2021,Imobiliário,198
+2021,Indústria,1492
+2021,Não classificado,283
+2021,Saúde,757
+2021,Serviços administrativos,1258
+2021,Serviços profissionais,1732
+2021,Tecnologia e comunicação,840
+2021,Transporte e entregas,1280
+2022,Agropecuária,44
+2022,"Beleza, consertos e outros",1518
+2022,Comércio,4641
+2022,Construção,1414
+2022,"Cultura, esporte e lazer",193
+2022,Educação,1344
+2022,"Energia, água e resíduos",31
+2022,Finanças e seguros,167
+2022,Hotéis e alimentação,1846
+2022,Imobiliário,197
+2022,Indústria,1228
+2022,Não classificado,186
+2022,Saúde,1055
+2022,Serviços administrativos,1423
+2022,Serviços profissionais,1761
+2022,Tecnologia e comunicação,904
+2022,Transporte e entregas,1626
+2023,Agropecuária,31
+2023,"Beleza, consertos e outros",1321
+2023,Comércio,4104
+2023,Construção,1491
+2023,"Cultura, esporte e lazer",194
+2023,Educação,1447
+2023,"Energia, água e resíduos",49
+2023,Extração mineral,2
+2023,Finanças e seguros,192
+2023,Hotéis e alimentação,1614
+2023,Imobiliário,255
+2023,Indústria,1072
+2023,Não classificado,171
+2023,Saúde,1172
+2023,Serviços administrativos,1580
+2023,Serviços profissionais,1833
+2023,Tecnologia e comunicação,795
+2023,Transporte e entregas,1590
+2024,Agropecuária,58
+2024,"Beleza, consertos e outros",1377
+2024,Comércio,4082
+2024,Construção,1610
+2024,"Cultura, esporte e lazer",276
+2024,Educação,1657
+2024,"Energia, água e resíduos",30
+2024,Finanças e seguros,254
+2024,Hotéis e alimentação,1733
+2024,Imobiliário,371
+2024,Indústria,1205
+2024,Não classificado,179
+2024,Saúde,1280
+2024,Serviços administrativos,1718
+2024,Serviços profissionais,2172
+2024,Tecnologia e comunicação,916
+2024,Transporte e entregas,2305
+2025,Agropecuária,54
+2025,"Beleza, consertos e outros",1731
+2025,Comércio,4753
+2025,Construção,1837
+2025,"Cultura, esporte e lazer",303
+2025,Educação,1765
+2025,"Energia, água e resíduos",32
+2025,Finanças e seguros,314
+2025,Hotéis e alimentação,2057
+2025,Imobiliário,433
+2025,Indústria,1465
+2025,Não classificado,166
+2025,Saúde,1690
+2025,Serviços administrativos,2146
+2025,Serviços profissionais,2499
+2025,Tecnologia e comunicação,1130
+2025,Transporte e entregas,3811
