@@ -6,11 +6,11 @@ João Pessoa virou um dos destinos mais comentados do Brasil. Este projeto usa d
 
 ## O que descobri
 
-- **Empresas:** a cidade abre 3 vezes mais empresas por ano do que em 2015. O crescimento foi de 209%, contra 153% no Brasil.
-- **Turismo:** o aeroporto recebeu 54% mais passageiros entre 2022 e 2025.
-- **População:** foi a capital do Nordeste onde a população mais cresceu em 2026.
-- **Moradia:** o preço dos imóveis subiu 76% entre 2021 e 2025, contra 35% na média do país.
-- **Renda:** cresceu 48% acima da inflação entre 2022 e 2025, mas segue abaixo da média das metrópoles.
+- **Empresas:** A cidade abre 3 vezes mais empresas por ano do que em 2015. O crescimento foi de 209%, contra 153% no Brasil.
+- **Turismo:** O aeroporto recebeu 54% mais passageiros entre 2022 e 2025.
+- **População:** Foi a capital do Nordeste onde a população mais cresceu em 2026.
+- **Moradia:** O preço dos imóveis subiu 76% entre 2021 e 2025, contra 35% na média do país.
+- **Renda:** Cresceu 48% acima da inflação entre 2022 e 2025, mas segue abaixo da média das metrópoles.
 
 **Resposta:** João Pessoa já crescia mais que o Brasil antes de virar destino da moda. O turismo pode ter ajudado, mas estes dados não provam que ele foi a causa.
 
