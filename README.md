@@ -1,6 +1,6 @@
 # João Pessoa em alta: o que mudou na cidade?
 
-João Pessoa virou um dos destinos mais comentados do Brasil. Este projeto usa dados públicos para responder: **o turismo acelerou um crescimento que já existia?**
+João Pessoa virou um dos destinos mais comentados do Brasil. Este projeto usa dados públicos para responder: **O turismo acelerou um crescimento que já existia?**
 
 ![Crescimento das aberturas de empresas](imagens/1_empresas_comparacao.png)
 
